@@ -53,10 +53,11 @@ public abstract class Notes : MonoBehaviour
         spawnPosition = spawnPos;
         judgePosition = judgePos;
 
-        // ★【重要】プールから取り出した瞬間に必ずスポーン位置に配置（瞬間移動対策）
+        // プールから取り出した瞬間に必ずスポーン位置に配置（瞬間移動対策）
         transform.position = spawnPosition;
 
         scrollSpeed = speed;
+
         judgeLineZ = judgePos.z;
 
         // JudgeManagerのリストに登録
